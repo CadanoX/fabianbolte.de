@@ -1,21 +1,41 @@
 <template>
-  <v-app-bar absolute app dark>
+  <v-app-bar
+    absolute
+    app
+    dark
+  >
     <v-toolbar-title>
-      <router-link to="/" class="toolbar-title">
-        <v-icon icon>{{icons.home}}</v-icon>
+      <router-link
+        to="/"
+        class="toolbar-title"
+      >
+        <v-icon icon>
+          {{ icons.home }}
+        </v-icon>
         {{ title }}
       </router-link>
     </v-toolbar-title>
     <v-spacer />
-    <v-btn icon href="https://github.com/cadanox" target="_blank">
-      <v-icon icon>{{icons.github}}</v-icon>
+    <v-btn
+      icon
+      href="https://github.com/cadanox"
+      target="_blank"
+    >
+      <v-icon icon>
+        {{ icons.github }}
+      </v-icon>
     </v-btn>
-    <v-btn icon href="mailto:fabian.bolte@web.de">
-      <v-icon icon>{{icons.email}}</v-icon>
+    <v-btn
+      icon
+      href="mailto:fabian.bolte@web.de"
+    >
+      <v-icon icon>
+        {{ icons.email }}
+      </v-icon>
     </v-btn>
     <v-app-bar-nav-icon @click="menuButtonClicked" />
 
-    <template v-slot:extension>
+    <template #extension>
       <breadcrumbs />
       <!-- <v-tabs fixed-tabs>
         <v-tab to="/">Home</v-tab>

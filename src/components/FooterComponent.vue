@@ -1,7 +1,13 @@
 <template>
-  <v-footer dark height="auto">
-    <v-flex text-center xs12>
-      &copy;{{year}} — <strong>Fabian Bolte</strong>
+  <v-footer
+    dark
+    height="auto"
+  >
+    <v-flex
+      text-center
+      xs12
+    >
+      &copy;{{ year }} — <strong>Fabian Bolte</strong>
     </v-flex>
   </v-footer>
 </template>

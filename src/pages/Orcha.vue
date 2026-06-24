@@ -18,7 +18,8 @@
         to integrate irregularities. The colors appear more hand-drawn than
         the solid color that is free from any imperfections. We add a strong
         black outline and both an inner and an outer shadow to each element of the chart. The latter are achieved by multiplying each element’s pixel image with a black and offset copy of itself.
-      </p></div>
+      </p>
+    </div>
   </project-component>
 </template>
 

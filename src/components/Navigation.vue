@@ -1,8 +1,13 @@
 <template>
-  <v-navigation-drawer v-model="show" absolute right temporary>
+  <v-navigation-drawer
+    v-model="show"
+    absolute
+    right
+    temporary
+  >
     <v-list-item>
       <v-list-item-avatar>
-        <v-img :src="profileImage"></v-img>
+        <v-img :src="profileImage" />
       </v-list-item-avatar>
 
       <v-list-item-content>
@@ -10,10 +15,15 @@
       </v-list-item-content>
     </v-list-item>
 
-    <v-divider></v-divider>
+    <v-divider />
 
     <v-list dense>
-      <v-list-item v-for="page in pages" :key="page.name" :to="page.link" link>
+      <v-list-item
+        v-for="page in pages"
+        :key="page.name"
+        :to="page.link"
+        link
+      >
         <v-list-item-icon>
           <v-icon>{{ page.icon }}</v-icon>
         </v-list-item-icon>

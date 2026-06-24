@@ -1,6 +1,6 @@
 <template>
   <project-component v-bind="data">
-    <div></div>
+    <div />
   </project-component>
 </template>
 

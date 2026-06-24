@@ -1,21 +1,32 @@
 <template>
-  <v-container id="home-container" v-resize="onResize" pa-0 fluid>
-    <div class="wrapper" :style="{width: contentSize.x, height: contentSize.y}">
-      <div id="imageContainer" :style="{marginLeft: imageX}">
+  <v-container
+    id="home-container"
+    v-resize="onResize"
+    pa-0
+    fluid
+  >
+    <div
+      class="wrapper"
+      :style="{width: contentSize.x, height: contentSize.y}"
+    >
+      <div
+        id="imageContainer"
+        :style="{marginLeft: imageX}"
+      >
         <img
           id="profileImage"
           :src="`./assets/svg/profile-reduced.svg`"
           alt="stylized profile image"
           style="height: 100%"
           @load="onImageLoad($event)"
-        />
+        >
         <img
           id="profileImageStrokes"
           :src="`./assets/svg/profilestrokes_animated.svg?a=`+ random"
           alt="animated edges of profile image"
           style="height: 100%"
           @load="onStrokesLoad($event)"
-        />
+        >
       </div>
       <v-flex
         id="linkWrapper"
@@ -25,10 +36,19 @@
         pl-md-8
         pl-lg-12
       >
-        <v-card class="pageLink" v-for="(page, i) in pages" :key="i">
-          <v-btn :to="page.link" elevation="24">
-            <v-icon class="mr-3">{{page.icon}}</v-icon>
-            {{page.name}}
+        <v-card
+          v-for="(page, i) in pages"
+          :key="i"
+          class="pageLink"
+        >
+          <v-btn
+            :to="page.link"
+            elevation="24"
+          >
+            <v-icon class="mr-3">
+              {{ page.icon }}
+            </v-icon>
+            {{ page.name }}
           </v-btn>
         </v-card>
       </v-flex>

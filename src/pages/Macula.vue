@@ -1,5 +1,7 @@
 <template>
-  <project-component v-bind="data">Additional content.</project-component>
+  <project-component v-bind="data">
+    Additional content.
+  </project-component>
 </template>
 
 <script>

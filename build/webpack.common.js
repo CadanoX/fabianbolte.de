@@ -58,7 +58,8 @@ module.exports = {
     new ESLintPlugin({
       extensions: ["js", "vue"],
       files: "src/**/*",
-      emitWarning: true
+      emitWarning: true,
+      fix: true
     }),
     new HtmlWebpackPlugin({
       template: "template.html",

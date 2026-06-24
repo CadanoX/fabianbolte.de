@@ -1,7 +1,10 @@
 <template>
   <v-app>
-    <navigation :showNav="navIsShown" />
-    <toolbar title="Fabian Bolte" @menuButtonClicked="showMenu" />
+    <navigation :show-nav="navIsShown" />
+    <toolbar
+      title="Fabian Bolte"
+      @menuButtonClicked="showMenu"
+    />
     <v-main dark>
       <transition
         :name="transitionName"

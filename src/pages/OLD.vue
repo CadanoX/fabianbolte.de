@@ -2,25 +2,25 @@
   <project-component v-bind="data">
     <div>
       <p>
-      The web-based control interface enables many of the following features:
-      <ul>
-        <li>Reading of sensor measurements</li>
-        <li>
-          Definition of optimal, acceptable, and critical ranges for each
-          individual measurement
-        </li>
-        <li>
-          Automatic adjustment of the environment to keep variables in their
-          optimal range
-        </li>
-        <li>Measurement-based control of plugged in devices</li>
-        <li>Time-based control of plugged in devices</li>
-        <li>Manual control of plugged in devices</li>
-        <li>Automatic storage of measurements for future analysis</li>
-        <li>Automatic smoothing of measurements for predictable action</li>
-        <li>Fine-grained control of storage and smoothing functionality</li>
-        <li>Download of stored measurements to USB</li>
-      </ul>
+        The web-based control interface enables many of the following features:
+        <ul>
+          <li>Reading of sensor measurements</li>
+          <li>
+            Definition of optimal, acceptable, and critical ranges for each
+            individual measurement
+          </li>
+          <li>
+            Automatic adjustment of the environment to keep variables in their
+            optimal range
+          </li>
+          <li>Measurement-based control of plugged in devices</li>
+          <li>Time-based control of plugged in devices</li>
+          <li>Manual control of plugged in devices</li>
+          <li>Automatic storage of measurements for future analysis</li>
+          <li>Automatic smoothing of measurements for predictable action</li>
+          <li>Fine-grained control of storage and smoothing functionality</li>
+          <li>Download of stored measurements to USB</li>
+        </ul>
       </p>
 
       <p>

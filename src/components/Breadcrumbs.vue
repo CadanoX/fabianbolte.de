@@ -1,6 +1,11 @@
 <template>
   <div>
-    <v-breadcrumbs :items="breadcrumbs" divider large elevation="6" />
+    <v-breadcrumbs
+      :items="breadcrumbs"
+      divider
+      large
+      elevation="6"
+    />
   </div>
 </template>
 

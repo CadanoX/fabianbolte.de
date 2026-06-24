@@ -1,10 +1,24 @@
 <template>
-  <v-row class="mx-1 mx-sm-4 mx-md-0" justify="center">
-    <v-col class="pa-0" cols="0" md="1" lg="2"></v-col>
+  <v-row
+    class="mx-1 mx-sm-4 mx-md-0"
+    justify="center"
+  >
+    <v-col
+      class="pa-0"
+      cols="0"
+      md="1"
+      lg="2"
+    />
     <v-col class="pa-0">
       <v-card width="100%">
         <v-row class="mx-1">
-          <v-col class="pa-1" cols="12" sm="4" md="3" lg="2">
+          <v-col
+            class="pa-1"
+            cols="12"
+            sm="4"
+            md="3"
+            lg="2"
+          >
             <v-img
               v-if="image"
               contain
@@ -18,26 +32,58 @@
             <p>
               <span v-if="authors">{{ authors }}</span>
               <span v-if="title">"{{ title }}",</span>
-              <span v-if="pub.BOOKTITLE" class="booktitle">in {{ pub.BOOKTITLE }},</span>
-              <span v-if="pub.PUBLISHER" class="publisher">{{ pub.PUBLISHER }},</span>
-              <span v-if="pub.JOURNAL" class="journal">{{ pub.JOURNAL }},</span>
+              <span
+                v-if="pub.BOOKTITLE"
+                class="booktitle"
+              >in {{ pub.BOOKTITLE }},</span>
+              <span
+                v-if="pub.PUBLISHER"
+                class="publisher"
+              >{{ pub.PUBLISHER }},</span>
+              <span
+                v-if="pub.JOURNAL"
+                class="journal"
+              >{{ pub.JOURNAL }},</span>
               <span v-if="pub.YEAR">{{ pub.YEAR }}</span>
             </p>
             <p>
-              <v-btn v-if="type" outlined class="ma-1 pubType" tile small>{{ type }}</v-btn>
-              <v-dialog v-model="dialog" width="500" @keydown.esc="dialog = false">
-                <template v-slot:activator="{ on }">
-                  <v-btn v-on="on" class="ma-1" small>
-                    <v-icon>{{icons.quote}}</v-icon>
+              <v-btn
+                v-if="type"
+                outlined
+                class="ma-1 pubType"
+                tile
+                small
+              >
+                {{ type }}
+              </v-btn>
+              <v-dialog
+                v-model="dialog"
+                width="500"
+                @keydown.esc="dialog = false"
+              >
+                <template #activator="{ on }">
+                  <v-btn
+                    class="ma-1"
+                    small
+                    v-on="on"
+                  >
+                    <v-icon>{{ icons.quote }}</v-icon>
                   </v-btn>
                 </template>
 
                 <v-card>
-                  <v-card-title primary-title>Bibtex</v-card-title>
+                  <v-card-title primary-title>
+                    Bibtex
+                  </v-card-title>
                   <v-card-text>
                     <div>{{ bibtexHeader }}</div>
                     <div style="margin-left: 20px;">
-                      <div v-for="(entry, i) in bibtexContent" :key="i" class="d-flex" style>
+                      <div
+                        v-for="(entry, i) in bibtexContent"
+                        :key="i"
+                        class="d-flex"
+                        style
+                      >
                         <span>{{ entry[0].toLowerCase() }}:&nbsp;</span>
                         <span>{{ entry[1] }}</span>
                       </div>
@@ -48,7 +94,13 @@
 
                   <v-card-actions>
                     <v-spacer />
-                    <v-btn color="orange" text @click="dialog = false">Done</v-btn>
+                    <v-btn
+                      color="orange"
+                      text
+                      @click="dialog = false"
+                    >
+                      Done
+                    </v-btn>
                   </v-card-actions>
                 </v-card>
               </v-dialog>
@@ -58,7 +110,9 @@
                 class="ma-1"
                 target="_blank"
                 small
-              >DOI</v-btn>
+              >
+                DOI
+              </v-btn>
               <v-btn
                 v-if="pub.URL"
                 :href="pub.URL"
@@ -67,7 +121,9 @@
                 small
                 color="blue darken-3"
               >
-                <v-icon class="mr-1">{{icons.pdf}}</v-icon>PDF
+                <v-icon class="mr-1">
+                  {{ icons.pdf }}
+                </v-icon>PDF
               </v-btn>
               <v-btn
                 v-if="video"
@@ -77,14 +133,21 @@
                 small
                 color="red darken-3"
               >
-                <v-icon class="mr-1">{{icons.video}}</v-icon>Video
+                <v-icon class="mr-1">
+                  {{ icons.video }}
+                </v-icon>Video
               </v-btn>
             </p>
           </v-col>
         </v-row>
       </v-card>
     </v-col>
-    <v-col class="pa-0" cols="0" md="1" lg="2"></v-col>
+    <v-col
+      class="pa-0"
+      cols="0"
+      md="1"
+      lg="2"
+    />
   </v-row>
 </template>
 
@@ -97,10 +160,12 @@ export default {
       required: true
     },
     image: {
-      type: Object
+      type: Object,
+      default: null
     },
     video: {
-      type: String
+      type: String,
+      default: ''
     }
   },
   data() {

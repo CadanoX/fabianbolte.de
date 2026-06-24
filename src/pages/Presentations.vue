@@ -1,7 +1,12 @@
 <template>
   <v-container fluid>
     <v-row>
-      <v-col v-for="(presentation, index) in presentations" :key="`pres-${index}`" cols="12" sm="6">
+      <v-col
+        v-for="(presentation, index) in presentations"
+        :key="`pres-${index}`"
+        cols="12"
+        sm="6"
+      >
         <presentation-card v-bind="presentation" />
       </v-col>
     </v-row>

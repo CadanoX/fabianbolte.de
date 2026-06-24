@@ -5,9 +5,19 @@
     dark
     hover
   >
-    <youtube v-if="video" :src="video" flex />
-    <v-card-title v-text="title" class="no-pointer" />
-    <v-card-text v-text="description" class="no-pointer"  />
+    <youtube
+      v-if="video"
+      :src="video"
+      flex
+    />
+    <v-card-title
+      class="no-pointer"
+      v-text="title"
+    />
+    <v-card-text
+      class="no-pointer"
+      v-text="description"
+    />
   </v-card>
 </template>
 
@@ -21,13 +31,16 @@ export default {
   },
   props: {
     video: {
-      type: String
+      type: String,
+      default: ''
     },
     title: {
-      type: String
+      type: String,
+      default: ''
     },
     description: {
-      type: String
+      type: String,
+      default: ''
     },
   }
 };

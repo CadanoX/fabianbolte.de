@@ -16,9 +16,16 @@
         :lazy-src="image.placeholder"
         class="image"
       >
-        <template v-slot:placeholder>
-          <v-row align="center" justify="center" class="ma-0">
-            <v-progress-circular indeterminate color="grey" />
+        <template #placeholder>
+          <v-row
+            align="center"
+            justify="center"
+            class="ma-0"
+          >
+            <v-progress-circular
+              indeterminate
+              color="grey"
+            />
           </v-row>
         </template>
       </v-img>
@@ -33,19 +40,24 @@
 export default {
   props: {
     project: {
-      type: Object
+      type: Object,
+      default: null
     },
     link: {
-      type: String
+      type: String,
+      default: ''
     },
     image: {
-      type: Object
+      type: Object,
+      default: () => ({ src: '', placeholder: '' })
     },
     title: {
-      type: String
+      type: String,
+      default: ''
     },
     description: {
-      type: String
+      type: String,
+      default: ''
     },
   }
 };
