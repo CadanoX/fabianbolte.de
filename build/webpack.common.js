@@ -1,19 +1,21 @@
 "use strict";
 
+const path = require("path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
+const ESLintPlugin = require("eslint-webpack-plugin");
 const { VueLoaderPlugin } = require("vue-loader");
 
 module.exports = {
   entry: {
     app: './src/index.js',
   },
-  module: {
+  resolve: {
+    alias: {
+      vue$: path.resolve(__dirname, "../node_modules/vue/dist/vue.esm.js")
+    },
+    extensions: [".js", ".vue", ".json"]
+  },  module: {
     rules: [
-      // {
-      //   test: /\.(js|vue)$/,
-      //   use: "eslint-loader",
-      //   enforce: "pre"
-      // },
       {
         test: /\.vue$/,
         use: "vue-loader"
@@ -53,6 +55,11 @@ module.exports = {
     ]
   },
   plugins: [
+    new ESLintPlugin({
+      extensions: ["js", "vue"],
+      files: "src/**/*",
+      emitWarning: true
+    }),
     new HtmlWebpackPlugin({
       template: "template.html",
       filename: "index.html",

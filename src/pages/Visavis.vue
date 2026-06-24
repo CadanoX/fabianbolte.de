@@ -35,9 +35,8 @@
 
 <script>
 import ProjectComponent from '../components/ProjectComponent.vue';
-import Youtube from '../components/Youtube.vue';
 export default {
-  components: { ProjectComponent, Youtube },
+  components: { ProjectComponent },
   data() {
     return {
       data: {
