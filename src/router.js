@@ -6,6 +6,12 @@ import Publications from "./pages/Publications.vue";
 import Presentations from "./pages/Presentations.vue";
 import About from "./pages/About.vue";
 
+import Clickopedia from "./pages/Clickopedia.vue";
+import ARnimator from "./pages/ARnimator.vue";
+import ObjectScanner from "./pages/ObjectScanner.vue";
+import XRHomemenu from "./pages/XRHomemenu.vue";
+import XRKeyboard from "./pages/XRKeyboard.vue";
+import Leapsaber from "./pages/Leapsaber.vue";
 import MeshPainter from "./pages/MeshPainter.vue";
 import Slots from "./pages/Slots.vue";
 import Orcha from "./pages/Orcha.vue";
@@ -41,6 +47,30 @@ export default new Router({
       component: About
     },
     {
+      path: "/portfolio/clickopedia",
+      component: Clickopedia
+    },
+    {
+      path: "/portfolio/arnimator",
+      component: ARnimator
+    },
+    {
+      path: "/portfolio/objectscanner",
+      component: ObjectScanner
+    },
+    {
+      path: "/portfolio/xrhomemenu",
+      component: XRHomemenu
+    },
+    {
+      path: "/portfolio/xrkeyboard",
+      component: XRKeyboard
+    },
+    {
+      path: "/portfolio/leapsaber",
+      component: Leapsaber
+    },
+    {
       path: "/portfolio/meshpainter",
       component: MeshPainter
     },
@@ -61,7 +91,7 @@ export default new Router({
       component: Visavis
     },
     {
-      path: "/portfolio/old",
+      path: "/portfolio/hydroponics",
       component: OLD
     },
     {

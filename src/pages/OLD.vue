@@ -2,7 +2,7 @@
   <project-component v-bind="data">
     <div>
       <p>
-        The web-based control interface enables many of the following features:
+        The web-based control interface has the following features:
         <ul>
           <li>Reading of sensor measurements</li>
           <li>
@@ -47,13 +47,13 @@ export default {
   data() {
     return {
       data: {
-      title: 'Hydroponics O.L.D.',
+      title: 'Hydroponics System.',
       image: require('../../assets/images/OLD-interface1.png'),
-      description: `O.L.D. is a device which can be connected to an existing water circuit in a green house or personal garden to optimize the grow conditions.
+      description: `We built a hydroponics device that can be connected to an existing water circuit in a green house or personal garden to optimize the grow conditions.
       It utilizes a main pump to extract water from the circuit into a separated container inside the device.
       It collects measures like temperature, PH, and electric conductivity via sensors and stores them for later analysis.
       Additional devices like diaphragma pumps and heaters allow for the adjustment of the environment to create optimal conditions for plant growth.
-      The O.L.D. hosts a website in the local network that can be accessed via the integrated touchscreen, as well as PC and mobile devices.
+      The device hosts a website in the local network that can be accessed via the integrated touchscreen, as well as PC and mobile devices.
       `,
       github: 'https://github.com/CadanoX/Hydroponics'
       }

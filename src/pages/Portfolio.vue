@@ -24,6 +24,42 @@ export default {
     return {
       projects: [
         {
+          title: "AI + XR Hackathon Winner",
+          image: require("../../assets/images/clickopedia.png"),
+          link: "clickopedia",
+          description: "AI Assistant with image segmentation and object detection running on augmented reality glasses."
+        },
+        {
+          title: "XR Hand Interactions",
+          image: require("../../assets/images/arnimator.png"),
+          link: "arnimator",
+          description: "Hand tracking for physics-based interactions in augmented reality."
+        },
+        {
+          title: "XR Object Scanning",
+          image: require("../../assets/images/object_scanning.png"),
+          link: "objectscanner",
+          description: "3D mesh generation of real objects from the camera feed of XR glasses."
+        },
+        {
+          title: "XR Home Menu",
+          image: require("../../assets/images/xr_homemenu.png"),
+          link: "xrhomemenu",
+          description: "Android launcher with touch and controller input on augmented reality glasses."
+        },
+        {
+          title: "XR Keyboard",
+          image: require("../../assets/images/xr_keyboard.png"),
+          link: "xrkeyboard",
+          description: "Multi-language keyboard with touch and controller input on augmented reality glasses."
+        },
+        {
+          title: "Beat Saber Clone",
+          image: require("../../assets/images/leapsaber.png"),
+          link: "leapsaber",
+          description: "Rhythm game on augmented reality glasses."
+        },
+        {
           title: "Mesh Painter",
           image: require("../../assets/images/mesh-painter.png"),
           link: "meshpainter",
@@ -57,9 +93,9 @@ export default {
             "Web-based IDE to support and enhance the development of prototypes for visualization algorithms."
         },
         {
-          title: "Hydroponics O.L.D.",
+          title: "Hydroponics System",
           image: require("../../assets/images/OLD-interface1.png"),
-          link: "old",
+          link: "hydroponics",
           description: `Self-regulating unit for automatic nutrition adjustment and watering of plants for optimal growth conditions.`
         },
         {
